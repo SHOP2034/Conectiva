@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alejo Barraza — Diseño Web con IA</title>
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Tus estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+        <div class="spinner" aria-hidden="true"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" aria-label="Principal">
+        <div class="nav-left">
+            <a href="#inicio" aria-label="Ir al inicio">
+                <img src="imagenes/logo.png" alt="Logo">
+            </a>
+            <div class="brand">Alejo Barraza</div>
+        </div>
+
+        <ul class="nav-links" id="navLinks" role="menu" aria-hidden="true">
+            <li role="none"><a role="menuitem" href="#inicio">Inicio</a></li>
+            <li role="none"><a role="menuitem" href="#por-que-necesitas">Por qué</a></li>
+            <li role="none"><a role="menuitem" href="#como-trabajo">Cómo trabajo</a></li>
+            <li role="none"><a role="menuitem" href="#portafolio">Portafolio</a></li>
+            <li role="none"><a role="menuitem" href="#planes">Planes</a></li>
+            <li role="none"><a role="menuitem" href="#contacto" class="btn">Contacto</a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+            <span class="bar" aria-hidden="true"></span>
+        </button>
+    </nav>
+
+    <!-- HEADER / HERO -->
+    <header id="inicio" class="hero" data-aos="fade-down">
+        <img src="imagenes/logo.png" class="logo" alt="Logo">
+        <h1>Tu negocio merece verse profesional</h1>
+        <p class="sub">Diseño web inteligente con IA — rápido, moderno y pensado para convertir visitas en clientes reales.</p>
+        <a href="#planes" class="cta-hero">Ver planes</a>
+    </header>
+
+    <!-- POR QUÉ TU NEGOCIO NECESITA UNA PÁGINA WEB -->
+    <section id="por-que-necesitas" class="why-section container">
+        <h2 data-aos="fade-up">Tu web: la diferencia entre que te llamen o que te ignoren</h2>
+
+        <p class="why-subtitle" data-aos="fade-up">
+            Una página profesional genera confianza, concentra tus canales (WhatsApp, Instagram, Facebook, TikTok y teléfono) y convierte curiosos en clientes.
+        </p>
+
+        <div class="why-grid">
+            <div class="why-item" data-aos="fade-up">
+                <img src="imagenes/ico_confianza.png" alt="Confianza">
+                <h3>Confianza inmediata</h3>
+                <p>Tu sitio actúa como tu carta de presentación: profesionaliza tu oferta y elimina la duda del comprador en segundos.</p>
+            </div>
+
+            <div class="why-item" data-aos="fade-up" data-aos-delay="50">
+                <img src="imagenes/ico_reloj.png" alt="Disponibilidad 24/7">
+                <h3>Disponible 24/7</h3>
+                <p>Tu negocio sigue vendiendo incluso mientras dormís. Siempre visible, siempre activo.</p>
+            </div>
+
+            <div class="why-item" data-aos="fade-up" data-aos-delay="100">
+                <img src="imagenes/ico_omnicanal.png" alt="Omnicanal">
+                <h3>Omnicanal: todas tus redes en un solo lugar</h3>
+                <p>Conectamos WhatsApp, llamadas, Instagram, Facebook, TikTok o cualquier canal que uses — el cliente elige cómo contactarte y vos no perdés oportunidades.</p>
+            </div>
+
+            <div class="why-item" data-aos="fade-up" data-aos-delay="150">
+                <img src="imagenes/ico_resultados.png" alt="Resultados">
+                <h3>Control y crecimiento medible</h3>
+                <p>Con métricas simples sabés qué funciona (qué página, qué llamado a la acción y de dónde vienen tus mejores clientes) para repetir lo que vende.</p>
+            </div>
+        </div>
+
+        <div class="why-meta" data-aos="fade-up">
+            <div class="meta-left">
+                <strong>Antes:</strong> consultas esporádicas — 
+                <strong>Después:</strong> flujo constante desde web y redes integradas.
+            </div>
+
+            <div class="meta-right">
+                <span class="meta-pill">Diagnóstico gratuito</span>
+                <a href="#contacto" class="btn-compact">Solicitá tu diagnóstico</a>
+            </div>
+        </div>
+
+        <blockquote class="why-testimonial" data-aos="fade-up" data-aos-delay="120">
+            “Mejoramos la confianza del cliente y aumentaron las consultas — ahora la mayoría llega por la web y redes integradas.” 
+            <footer>— Cliente local, rubro gastronomía</footer>
+        </blockquote>
+
+        <p class="why-note" data-aos="fade-up">
+            *Integramos cualquier red o número que uses. También entregamos un QR profesional listo para imprimir y compartir.
+        </p>
+    </section>
+
+    <!-- CÓMO TRABAJO -->
+    <section id="como-trabajo" class="work-section container" data-aos="fade-up">
+        <h2>¿Cómo trabajo?</h2>
+
+        <p class="work-intro" data-aos="fade-up">
+            Un proceso simple, rápido y pensado para que consigas una web profesional sin complicarte.
+        </p>
+
+        <div class="work-grid">
+            <div class="work-item" data-aos="zoom-in">
+                <span class="step-number">1</span>
+                <h3>Descubrimiento estratégico</h3>
+                <p>Analizo tu negocio, tu rubro y qué hace que los clientes te elijan. Definimos juntos la propuesta que más vende.</p>
+            </div>
+
+            <div class="work-item" data-aos="zoom-in">
+                <span class="step-number">2</span>
+                <h3>Diseño + IA optimizada</h3>
+                <p>Creo la web en base a tu identidad y tus objetivos. Uso IA para mejorar imágenes, textos y velocidad del proceso.</p>
+            </div>
+
+            <div class="work-item" data-aos="zoom-in">
+                <span class="step-number">3</span>
+                <h3>Lanzamiento + soporte</h3>
+                <p>Publicamos tu web, conectamos tus canales y te entrego soporte y actualizaciones según el plan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLANES -->
+    <section id="planes" class="pricing-section container">
+        <h2 class="pricing-title" data-aos="fade-up">Planes y Precios</h2>
+        <p class="pricing-sub" data-aos="fade-up">
+            Elegí el plan que mejor se adapte a tu negocio. Cada plan incluye diseño profesional, optimización con IA y mantenimiento mensual opcional.
+        </p>
+
+        <div class="pricing-grid">
+            <!-- PLAN 1 -->
+            <div class="card" data-aos="fade-up">
+                <h2>Ficha Profesional</h2>
+                <ul>
+                    <li>Landing Page</li>
+                    <li>QR profesional</li>
+                    <li>Botones a WhatsApp / llamadas / redes</li>
+                    <li>Mejoras con IA</li>
+                </ul>
+                <h3 class="price">$75.000</h3>
+                <p class="maintenance">Mantenimiento mensual opcional: <strong>$18.000</strong></p>
+                <a class="btn" href="#contacto">Contratar</a>
+            </div>
+
+          <!-- PLAN GASTRONOMÍA -->
+            <div class="card" data-aos="fade-up">
+                <h2>Menú Gastronómico</h2>
+                <ul>
+                    <li>Carta digital profesional</li>
+                    <li>QR por mesa / mostrador</li>
+                    <li>Fotos optimizadas de productos</li>
+                    <li>Secciones: Bebidas, Platos, Postres y Promos</li>
+                    <li>Gestión rápida de cambios de precio</li>
+                    <li>Hosting Gratis incluido</li>
+                </ul>
+                <h3>$95.000</h3>
+                <p>Actualización mensual opcional: $20.000</p>
+                <a class="btn" href="#contacto">Contratar</a>
+            </div>
+          
+            <!-- PLAN 2 -->
+            <div class="card" data-aos="fade-up">
+                <h2>Plan Negocio</h2>
+                <ul>
+                    <li>4–5 secciones</li>
+                    <li>Sistema de turnos / reservas</li>
+                    <li>Integración de redes + WhatsApp</li>
+                    <li>Optimización de imágenes</li>
+                </ul>
+                <h3 class="price">$140.000</h3>
+                <p class="maintenance">Mantenimiento mensual opcional: <strong>$28.000</strong></p>
+                <a class="btn" href="#contacto">Contratar</a>
+            </div>
+
+            
+
+            <!-- PLAN PRO -->
+            <div class="card pro" data-aos="fade-up">
+                <h2>Catálogo PRO</h2>
+                <ul>
+                    <li>Catálogo hasta 150 productos</li>
+                    <li>Stock dinámico (JSON)</li>
+                    <li>Panel de gestión (ops manuales por mantenimiento)</li>
+                    <li>Optimización avanzada + CDN</li>
+                </ul>
+                <h3 class="price">$250.000</h3>
+                <p class="maintenance">Mantenimiento mensual opcional: <strong>$45.000</strong></p>
+                <a class="btn" href="#contacto">Contratar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTAFOLIO -->
+    <section id="portafolio" class="portfolio container" data-aos="fade-up">
+        <h2>Portafolio Real</h2>
+        <div class="portfolio-grid">
+            <img src="imagenes/proyecto1.jpg" alt="Proyecto 1" data-aos="fade-up">
+            <img src="imagenes/proyecto2.jpg" alt="Proyecto 2" data-aos="fade-up">
+            <img src="imagenes/proyecto3.jpg" alt="Proyecto 3" data-aos="fade-up">
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto">
+        <h3 style="font-size: 20px; color: var(--white); margin-bottom: 10px;">¿Por qué elegir un sitio web creado con IA?</h3>
+        <p style="max-width:700px; margin: 0 auto 22px; opacity:.9; color: rgba(255,255,255,0.9);">
+            Obtené una web profesional, rápida y optimizada sin gastos de servidores. Sitios modernos que cargren rápido, posicionan mejor y convierten visitas en clientes.
+        </p>
+
+        <a class="whatsapp-btn" href="https://wa.me/549XXXXXXXX" target="_blank" rel="noopener">
+            Contactar por WhatsApp
+        </a>
+
+        <p style="margin-top:18px; opacity:.75; color: #ddd;">© 2025 — Alejo Barraza | Desarrollo Web con IA</p>
+    </footer>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- JS principal -->
+    <script src="script.js"></script>
+</body>
+</html>

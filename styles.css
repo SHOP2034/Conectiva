@@ -1,0 +1,503 @@
+/* ---------------------------------------------
+   PALETA CORPORATIVA PREMIUM
+--------------------------------------------- */
+:root {
+    --blue-steel: #0A3D62;
+    --blue-soft: #1B4F72;
+    --gold: #CFA85B;
+    --light-bg: #F2F4F7;
+    --text-dark: #1C1C1E;
+    --white: #FFFFFF;
+    --card-bg: #FFFFFF;
+    --shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+/* ---------------------------------------------
+   DARK MODE AUTOMÁTICO
+--------------------------------------------- */
+@media(prefers-color-scheme: dark) {
+    :root {
+        --light-bg: #0F0F0F;
+        --card-bg: #1A1A1A;
+        --text-dark: #EAEAEA;
+        --shadow: 0 6px 20px rgba(0,0,0,0.45);
+    }
+
+    body {
+        background: var(--light-bg);
+        color: var(--text-dark);
+    }
+
+    header.hero {
+        background: linear-gradient(135deg, #021523, #0A3D62);
+    }
+
+    footer {
+        background: #050505;
+        color: #ccc;
+    }
+}
+
+/* ---------------------------------------------
+   GENERAL
+--------------------------------------------- */
+body {
+    margin: 0;
+    background: var(--light-bg);
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+}
+
+.container {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ---------------------------------------------
+   LOADER ANIMADO
+--------------------------------------------- */
+#loader {
+    position: fixed;
+    inset: 0;
+    background: var(--light-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.spinner {
+    width: 70px;
+    height: 70px;
+    border: 6px solid var(--blue-soft);
+    border-top: 6px solid var(--gold);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.hide {
+    opacity: 0;
+    visibility: hidden;
+    transition: .6s ease;
+}
+
+/* ---------------------------------------------
+   HEADER HERO
+--------------------------------------------- */
+header.hero {
+    background: linear-gradient(135deg, var(--blue-steel), var(--blue-soft));
+    padding: 90px 20px;
+    text-align: center;
+    color: var(--white);
+}
+
+.logo {
+    width: 150px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 6px 12px rgba(0,0,0,0.3));
+}
+
+header.hero h1 {
+    font-size: 2.7rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+header.hero .sub {
+    max-width: 620px;
+    margin: 0 auto 28px;
+    font-size: 1.15rem;
+    opacity: 0.9;
+}
+
+.cta-hero {
+    display: inline-block;
+    padding: 14px 26px;
+    background: var(--gold);
+    color: #111;
+    font-weight: 700;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.cta-hero:hover {
+    opacity: .85;
+    transform: translateY(-2px);
+}
+
+/* ---------------------------------------------
+   POR QUÉ NECESITÁS PRESENCIA ONLINE
+--------------------------------------------- */
+.why-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.why-section h2 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+    line-height: 1.06;
+}
+
+.why-subtitle {
+    max-width: 720px;
+    margin: 0 auto 36px;
+    font-size: 1.05rem;
+    opacity: .9;
+}
+
+.why-grid {
+    display: grid;
+    gap: 28px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.why-item {
+    background: var(--card-bg);
+    padding: 26px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    border-left: 6px solid var(--gold);
+    transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.why-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.why-item img {
+    width: 52px;
+    margin-bottom: 12px;
+}
+
+.why-item h3 {
+    margin: 0 0 6px;
+    font-size: 1.12rem;
+    font-weight: 700;
+}
+
+.why-item p {
+    margin: 0;
+    opacity: .9;
+}
+
+/* Testimonio */
+.why-testimonial {
+    margin: 32px auto 0;
+    max-width: 900px;
+    font-style: italic;
+    background: var(--card-bg);
+    padding: 18px 22px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid rgba(0,0,0,0.06);
+}
+
+.why-testimonial footer {
+    margin-top: 8px;
+    font-style: normal;
+    font-weight: 700;
+    opacity: .85;
+}
+
+/* ---------------------------------------------
+   CÓMO TRABAJO
+--------------------------------------------- */
+.work-section {
+    padding: 70px 0;
+    text-align: center;
+}
+
+.work-grid {
+    margin-top: 40px;
+    display: grid;
+    gap: 35px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.work-item {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    border-top: 6px solid var(--blue-steel);
+    transition: .25s ease;
+}
+
+.work-item:hover {
+    transform: translateY(-4px);
+}
+
+/* ---------------------------------------------
+   PLANES
+--------------------------------------------- */
+.pricing-section {
+    padding: 70px 0;
+}
+
+.pricing-title {
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 50px;
+    font-weight: 800;
+}
+
+.pricing-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    border-top: 6px solid var(--blue-soft);
+    transition: .25s ease;
+}
+
+.card.pro {
+    border-top-color: var(--gold);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin: 14px 0 18px;
+}
+
+.card ul li {
+    padding: 6px 0;
+    font-size: .98rem;
+}
+
+.card h3 {
+    font-size: 1.7rem;
+    margin: 10px 0 6px;
+    font-weight: 700;
+}
+
+.btn {
+    display: block;
+    background: var(--blue-steel);
+    color: var(--white);
+    padding: 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: .25s ease;
+}
+
+.btn:hover {
+    background: var(--blue-soft);
+}
+
+/* ---------------------------------------------
+   PORTAFOLIO
+--------------------------------------------- */
+.portfolio {
+    margin-top: 60px;
+}
+
+.portfolio-grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.portfolio img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+}
+
+.portfolio img:hover {
+    transform: scale(1.03);
+}
+
+/* ---------------------------------------------
+   FOOTER
+--------------------------------------------- */
+footer {
+    background: #0B0B0B;
+    color: #bbb;
+    text-align: center;
+    padding: 50px 20px;
+    margin-top: 50px;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    padding: 15px 24px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+/* ---------------------------------------------
+   NAVBAR
+--------------------------------------------- */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1200;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 4%;
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(6px);
+    gap: 12px;
+}
+
+.nav-left { 
+    display:flex; 
+    align-items:center; 
+    gap:12px; 
+}
+
+.nav-left img { 
+    height:44px; 
+    display:block; 
+}
+
+.nav-left .brand { 
+    font-weight:700; 
+    color:var(--white); 
+    font-size:1rem; 
+}
+
+.nav-links {
+    display:flex;
+    gap:18px;
+    list-style:none;
+    margin:0;
+    padding:0;
+    align-items:center;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration:none;
+    font-weight:600;
+    font-size:0.95rem;
+    padding:8px 10px;
+    border-radius:8px;
+}
+
+.nav-links a:hover { 
+    background: rgba(255,255,255,0.04); 
+}
+
+/* HAMBURGER BUTTON */
+.hamburger {
+    display:none;
+    width:44px;
+    height:44px;
+    border-radius:8px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.06);
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+}
+
+.hamburger .bar { 
+    width:22px; 
+    height:2px; 
+    background:var(--white);
+    position:relative;
+    transition: .18s ease; 
+}
+
+.hamburger .bar::before, 
+.hamburger .bar::after {
+    content:"";
+    position:absolute;
+    left:0; 
+    right:0;
+    height:2px;
+    background:var(--white);
+    transition: .18s ease;
+}
+
+.hamburger .bar::before { 
+    top:-7px; 
+}
+
+.hamburger .bar::after { 
+    top:7px; 
+}
+
+/* Mobile menu */
+@media (max-width: 880px) {
+
+    .nav-links { 
+        position: fixed;
+        right: 16px;
+        top: 70px;
+        background: var(--card-bg);
+        color: var(--text-dark);
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px;
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        display: none;
+        min-width: 200px;
+    }
+
+    .nav-links a { 
+        color: var(--text-dark); 
+    }
+
+    .hamburger { 
+        display:flex; 
+    }
+
+    .nav-links.open { 
+        display:flex; 
+    }
+}
+
+/* Animated hamburger */
+.hamburger.open .bar { 
+    transform: rotate(45deg); 
+}
+
+.hamburger.open .bar::before { 
+    transform: rotate(90deg); 
+    top:0; 
+}
+
+.hamburger.open .bar::after { 
+    opacity:0; 
+    transform: translateX(10px); 
+}
+
+/* Ajustes para dark mode */
+@media (prefers-color-scheme: dark) {
+    .nav-links { 
+        background: var(--card-bg); 
+    }
+    .nav-left .brand { 
+        color: var(--white); 
+    }
+}
